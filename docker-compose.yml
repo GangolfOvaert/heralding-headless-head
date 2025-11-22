@@ -7,7 +7,7 @@ services:
     environment:
       - DB_HOST=${DB_HOST}
       - DB_NAME=${DB_NAME}
-      - DB_USER=${DB_USER}
+      - DB_USER=${DB_USER} 
       - DB_PASSWORD=${DB_PASSWORD}
       - API_AUTH_TOKENS=${API_AUTH_TOKENS}
       - RATE_LIMIT=${RATE_LIMIT}
@@ -22,7 +22,7 @@ services:
       - "3306:3306"
     environment:
       # It is good practice to also move the root password to .env
-      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root_secure_password}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
       MYSQL_DATABASE: ${DB_NAME}
       MYSQL_USER: ${DB_USER}
       MYSQL_PASSWORD: ${DB_PASSWORD}
